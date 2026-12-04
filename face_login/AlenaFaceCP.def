@@ -1,0 +1,4 @@
+LIBRARY AlenaFaceCP
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE
